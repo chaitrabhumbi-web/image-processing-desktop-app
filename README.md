@@ -25,3 +25,15 @@ The application demonstrates practical implementation of image processing techni
 
 ## 🚀 How to Run
 1. Clone the repository:
+2. Install dependencies:
+3. Run the application: 
+## 🎯 Purpose
+This project showcases the ability to build desktop applications and apply image processing techniques using Python.
+
+## 🚀 Future Improvements
+- Add more advanced filters
+- Integrate AI-based image enhancement
+- Export processed images
+
+## 👩‍💻 Author
+Chaitra Humbi
