@@ -1,4 +1,3 @@
-# image-processing-desktop-app
 # Image Processing GUI Application (Python)
 
 ## 📌 Description
